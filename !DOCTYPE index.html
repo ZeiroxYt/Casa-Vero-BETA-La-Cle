@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Casa Vero (BETA)</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #ffffff;
+      color: #222222;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 25px 8%;
+      border-bottom: 1px solid #eeeeee;
+      position: sticky;
+      top: 0;
+      background: white;
+      z-index: 1000;
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    .beta {
+      font-size: 12px;
+      background-color: #222222;
+      color: white;
+      padding: 4px 8px;
+      border-radius: 20px;
+      margin-left: 8px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #222222;
+      margin-left: 30px;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      opacity: 0.6;
+    }
+
+    .hero {
+      min-height: 80vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .hero h1 {
+      font-size: 58px;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 20px;
+      color: #666666;
+      max-width: 650px;
+      line-height: 1.6;
+      margin-bottom: 30px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 15px 30px;
+      background-color: #222222;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    .button:hover {
+      transform: translateY(-2px);
+      opacity: 0.85;
+    }
+
+    .contact {
+      min-height: 70vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 60px 20px;
+      border-top: 1px solid #eeeeee;
+    }
+
+    .contact h2 {
+      font-size: 50px;
+      margin-bottom: 40px;
+    }
+
+    .contact-info {
+      font-size: 30px;
+      line-height: 2;
+      font-weight: bold;
+    }
+
+    .contact-info a {
+      color: #222222;
+      text-decoration: none;
+    }
+
+    .contact-info a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      border-top: 1px solid #eeeeee;
+      color: #777777;
+      font-size: 14px;
+    }
+
+    @media (max-width: 700px) {
+      nav a {
+        margin-left: 10px;
+        font-size: 13px;
+      }
+
+      .hero h1 {
+        font-size: 40px;
+      }
+
+      .contact h2 {
+        font-size: 38px;
+      }
+
+      .contact-info {
+        font-size: 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">
+      Casa Vero <span class="beta">BETA</span>
+    </div>
+
+    <nav>
+      <a href="#accueil">Accueil</a>
+      <a href="#biens">Nos biens</a>
+      <a href="#estimation">Estimation</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero" id="accueil">
+      <h1>Casa Vero</h1>
+
+      <p>
+        Les clés d'une nouvelle histoire.
+        Découvrez une nouvelle façon de vendre, acheter
+        et trouver votre futur chez-vous.
+      </p>
+
+      <a href="#contact" class="button">
+        Nous contacter
+      </a>
+    </section>
+
+    <section class="contact" id="contact">
+
+      <h2>Contact</h2>
+
+      <div class="contact-info">
+
+        <p>
+          📞 Num tél :
+          <a href="tel:0631751807">
+            06 31 75 18 07
+          </a>
+        </p>
+
+        <p>
+          ✉️ Mail :
+          <a href="mailto:veronique.soqueiro@gmail.com">
+            veronique.soqueiro@gmail.com
+          </a>
+        </p>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer>
+    © 2026 Casa Vero — Version BETA
+  </footer>
+
+</body>
+</html>
